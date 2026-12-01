@@ -1,39 +1,39 @@
 {
   "is_demo": false,
-  "score": 10,
-  "score_change": 0,
+  "score": 12,
+  "score_change": 2,
   "status": "Baixo risco",
   "headline": "Mercado ainda saudável",
   "summary_title": "Leitura do mercado",
   "summary": "Os sinais de preço e volatilidade ainda não formam uma combinação típica de bolha. O mercado pode estar aquecido, mas o quadro geral permanece em zona saudável.",
-  "updated_at": "2026-11-29T19:27:35.828823Z",
+  "updated_at": "2026-12-01T00:12:17.085116Z",
   "market_cards": [
     {
       "label": "NVIDIA",
       "symbol": "NVDA",
-      "value": "150,49",
-      "change": "+0,80% no último pregão",
+      "value": "152,55",
+      "change": "+1,37% no último pregão",
       "direction": "positive"
     },
     {
       "label": "Nasdaq",
       "symbol": "IXIC",
-      "value": "24.129,50",
-      "change": "+2,31% no último pregão",
+      "value": "24.479,21",
+      "change": "+1,45% no último pregão",
       "direction": "positive"
     },
     {
       "label": "VIX",
       "symbol": "VIX",
-      "value": "23,81",
-      "change": "-11,16% no último pregão",
+      "value": "21,96",
+      "change": "-7,77% no último pregão",
       "direction": "negative"
     },
     {
       "label": "Semicondutores",
       "symbol": "SMH",
-      "value": "440,06",
-      "change": "+4,17% no último pregão",
+      "value": "449,22",
+      "change": "+2,08% no último pregão",
       "direction": "positive"
     }
   ],
@@ -58,19 +58,19 @@
     },
     {
       "name": "Concentração Big Tech",
-      "score": 19,
+      "score": 20,
       "weight": 15,
       "note": "Liderança do mercado"
     },
     {
       "name": "Complacência do VIX",
-      "score": 47,
+      "score": 54,
       "weight": 15,
       "note": "Baixa volatilidade"
     },
     {
       "name": "Distância da média de 200 dias",
-      "score": 2,
+      "score": 6,
       "weight": 15,
       "note": "Alongamento de preço"
     }
@@ -719,6 +719,10 @@
     {
       "date": "2026-11-29",
       "score": 10
+    },
+    {
+      "date": "2026-12-01",
+      "score": 12
     }
   ],
   "methodology_version": "1.0-price-proxy",
