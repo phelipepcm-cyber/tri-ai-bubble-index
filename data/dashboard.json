@@ -1,46 +1,46 @@
 {
   "is_demo": false,
-  "score": 12,
-  "score_change": 2,
+  "score": 15,
+  "score_change": 3,
   "status": "Baixo risco",
   "headline": "Mercado ainda saudável",
   "summary_title": "Leitura do mercado",
   "summary": "Os sinais de preço e volatilidade ainda não formam uma combinação típica de bolha. O mercado pode estar aquecido, mas o quadro geral permanece em zona saudável.",
-  "updated_at": "2026-12-01T00:12:17.085116Z",
+  "updated_at": "2026-12-02T09:15:54.455010Z",
   "market_cards": [
     {
       "label": "NVIDIA",
       "symbol": "NVDA",
-      "value": "152,55",
-      "change": "+1,37% no último pregão",
-      "direction": "positive"
+      "value": "156,67",
+      "change": "0,00% no último pregão",
+      "direction": "neutral"
     },
     {
       "label": "Nasdaq",
       "symbol": "IXIC",
-      "value": "24.479,21",
-      "change": "+1,45% no último pregão",
-      "direction": "positive"
+      "value": "24.800,05",
+      "change": "0,00% no último pregão",
+      "direction": "neutral"
     },
     {
       "label": "VIX",
       "symbol": "VIX",
-      "value": "21,96",
-      "change": "-7,77% no último pregão",
-      "direction": "negative"
+      "value": "19,81",
+      "change": "+2,86% no último pregão",
+      "direction": "positive"
     },
     {
       "label": "Semicondutores",
       "symbol": "SMH",
-      "value": "449,22",
-      "change": "+2,08% no último pregão",
-      "direction": "positive"
+      "value": "467,13",
+      "change": "0,00% no último pregão",
+      "direction": "neutral"
     }
   ],
   "components": [
     {
       "name": "Momentum Nasdaq",
-      "score": 0,
+      "score": 5,
       "weight": 20,
       "note": "Retorno e aceleração"
     },
@@ -58,19 +58,19 @@
     },
     {
       "name": "Concentração Big Tech",
-      "score": 20,
+      "score": 22,
       "weight": 15,
       "note": "Liderança do mercado"
     },
     {
       "name": "Complacência do VIX",
-      "score": 54,
+      "score": 63,
       "weight": 15,
       "note": "Baixa volatilidade"
     },
     {
       "name": "Distância da média de 200 dias",
-      "score": 6,
+      "score": 10,
       "weight": 15,
       "note": "Alongamento de preço"
     }
@@ -723,6 +723,10 @@
     {
       "date": "2026-12-01",
       "score": 12
+    },
+    {
+      "date": "2026-12-02",
+      "score": 15
     }
   ],
   "methodology_version": "1.0-price-proxy",
