@@ -6,7 +6,7 @@
   "headline": "Mercado ainda saudável",
   "summary_title": "Leitura do mercado",
   "summary": "Os sinais de preço e volatilidade ainda não formam uma combinação típica de bolha. O mercado pode estar aquecido, mas o quadro geral permanece em zona saudável.",
-  "updated_at": "2026-12-13T03:04:36.548858Z",
+  "updated_at": "2026-12-14T02:34:40.929655Z",
   "market_cards": [
     {
       "label": "NVIDIA",
@@ -758,6 +758,10 @@
     },
     {
       "date": "2026-12-13",
+      "score": 12
+    },
+    {
+      "date": "2026-12-14",
       "score": 12
     }
   ],
