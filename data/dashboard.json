@@ -1,52 +1,52 @@
 {
   "is_demo": false,
-  "score": 16,
-  "score_change": 4,
+  "score": 21,
+  "score_change": 5,
   "status": "Baixo risco",
   "headline": "Mercado ainda saudável",
   "summary_title": "Leitura do mercado",
   "summary": "Os sinais de preço e volatilidade ainda não formam uma combinação típica de bolha. O mercado pode estar aquecido, mas o quadro geral permanece em zona saudável.",
-  "updated_at": "2026-12-17T17:16:41.182806Z",
+  "updated_at": "2026-12-18T16:51:55.384415Z",
   "market_cards": [
     {
       "label": "NVIDIA",
       "symbol": "NVDA",
-      "value": "135,60",
-      "change": "+9,99% no último pregão",
+      "value": "138,36",
+      "change": "+0,43% no último pregão",
       "direction": "positive"
     },
     {
       "label": "Nasdaq",
       "symbol": "IXIC",
-      "value": "24.276,84",
-      "change": "+3,53% no último pregão",
+      "value": "24.796,99",
+      "change": "+1,54% no último pregão",
       "direction": "positive"
     },
     {
       "label": "VIX",
       "symbol": "VIX",
-      "value": "20,81",
-      "change": "-12,45% no último pregão",
+      "value": "18,03",
+      "change": "-11,53% no último pregão",
       "direction": "negative"
     },
     {
       "label": "Semicondutores",
       "symbol": "SMH",
-      "value": "461,02",
-      "change": "+6,65% no último pregão",
-      "direction": "positive"
+      "value": "465,69",
+      "change": "-0,55% no último pregão",
+      "direction": "negative"
     }
   ],
   "components": [
     {
       "name": "Momentum Nasdaq",
-      "score": 5,
+      "score": 17,
       "weight": 20,
       "note": "Retorno e aceleração"
     },
     {
       "name": "Momentum NVIDIA",
-      "score": 0,
+      "score": 4,
       "weight": 20,
       "note": "Proxy de euforia em IA"
     },
@@ -64,13 +64,13 @@
     },
     {
       "name": "Complacência do VIX",
-      "score": 59,
+      "score": 71,
       "weight": 15,
       "note": "Baixa volatilidade"
     },
     {
       "name": "Distância da média de 200 dias",
-      "score": 3,
+      "score": 9,
       "weight": 15,
       "note": "Alongamento de preço"
     }
@@ -775,6 +775,10 @@
     {
       "date": "2026-12-17",
       "score": 16
+    },
+    {
+      "date": "2026-12-18",
+      "score": 21
     }
   ],
   "methodology_version": "1.0-price-proxy",
