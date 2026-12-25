@@ -1,38 +1,38 @@
 {
   "is_demo": false,
   "score": 25,
-  "score_change": 2,
+  "score_change": 0,
   "status": "Baixo risco",
   "headline": "Mercado ainda saudável",
   "summary_title": "Leitura do mercado",
   "summary": "Os sinais de preço e volatilidade ainda não formam uma combinação típica de bolha. O mercado pode estar aquecido, mas o quadro geral permanece em zona saudável.",
-  "updated_at": "2026-12-24T17:51:57.579340Z",
+  "updated_at": "2026-12-25T17:53:08.608063Z",
   "market_cards": [
     {
       "label": "NVIDIA",
       "symbol": "NVDA",
-      "value": "141,40",
-      "change": "+0,42% no último pregão",
+      "value": "141,83",
+      "change": "+0,72% no último pregão",
       "direction": "positive"
     },
     {
       "label": "Nasdaq",
       "symbol": "IXIC",
-      "value": "25.184,77",
-      "change": "+0,62% no último pregão",
+      "value": "25.187,15",
+      "change": "+0,63% no último pregão",
       "direction": "positive"
     },
     {
       "label": "VIX",
       "symbol": "VIX",
-      "value": "14,96",
-      "change": "-4,59% no último pregão",
+      "value": "14,82",
+      "change": "-5,48% no último pregão",
       "direction": "negative"
     },
     {
       "label": "Semicondutores",
       "symbol": "SMH",
-      "value": "448,64",
+      "value": "448,65",
       "change": "-0,67% no último pregão",
       "direction": "negative"
     }
@@ -46,7 +46,7 @@
     },
     {
       "name": "Momentum NVIDIA",
-      "score": 3,
+      "score": 4,
       "weight": 20,
       "note": "Proxy de euforia em IA"
     },
@@ -64,7 +64,7 @@
     },
     {
       "name": "Complacência do VIX",
-      "score": 83,
+      "score": 84,
       "weight": 15,
       "note": "Baixa volatilidade"
     },
@@ -76,10 +76,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-06-08",
-      "score": 29
-    },
     {
       "date": "2026-06-09",
       "score": 30
@@ -794,6 +790,10 @@
     },
     {
       "date": "2026-12-24",
+      "score": 25
+    },
+    {
+      "date": "2026-12-25",
       "score": 25
     }
   ],
