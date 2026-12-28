@@ -1,40 +1,40 @@
 {
   "is_demo": false,
-  "score": 25,
-  "score_change": 0,
+  "score": 24,
+  "score_change": -1,
   "status": "Baixo risco",
   "headline": "Mercado ainda saudável",
   "summary_title": "Leitura do mercado",
   "summary": "Os sinais de preço e volatilidade ainda não formam uma combinação típica de bolha. O mercado pode estar aquecido, mas o quadro geral permanece em zona saudável.",
-  "updated_at": "2026-12-27T17:27:40.148562Z",
+  "updated_at": "2026-12-28T21:37:16.864100Z",
   "market_cards": [
     {
       "label": "NVIDIA",
       "symbol": "NVDA",
-      "value": "141,83",
-      "change": "+0,72% no último pregão",
-      "direction": "positive"
+      "value": "141,85",
+      "change": "+0,01% no último pregão",
+      "direction": "neutral"
     },
     {
       "label": "Nasdaq",
       "symbol": "IXIC",
-      "value": "25.187,15",
-      "change": "+0,63% no último pregão",
-      "direction": "positive"
+      "value": "25.090,63",
+      "change": "-0,38% no último pregão",
+      "direction": "negative"
     },
     {
       "label": "VIX",
       "symbol": "VIX",
-      "value": "14,82",
-      "change": "-5,48% no último pregão",
-      "direction": "negative"
+      "value": "15,43",
+      "change": "+4,12% no último pregão",
+      "direction": "positive"
     },
     {
       "label": "Semicondutores",
       "symbol": "SMH",
-      "value": "448,65",
-      "change": "-0,67% no último pregão",
-      "direction": "negative"
+      "value": "451,88",
+      "change": "+0,72% no último pregão",
+      "direction": "positive"
     }
   ],
   "components": [
@@ -58,28 +58,24 @@
     },
     {
       "name": "Concentração Big Tech",
-      "score": 42,
+      "score": 36,
       "weight": 15,
       "note": "Liderança do mercado"
     },
     {
       "name": "Complacência do VIX",
-      "score": 84,
+      "score": 82,
       "weight": 15,
       "note": "Baixa volatilidade"
     },
     {
       "name": "Distância da média de 200 dias",
-      "score": 13,
+      "score": 12,
       "weight": 15,
       "note": "Alongamento de preço"
     }
   ],
   "history": [
-    {
-      "date": "2026-06-10",
-      "score": 31
-    },
     {
       "date": "2026-06-11",
       "score": 32
@@ -795,6 +791,10 @@
     {
       "date": "2026-12-27",
       "score": 25
+    },
+    {
+      "date": "2026-12-28",
+      "score": 24
     }
   ],
   "methodology_version": "1.0-price-proxy",
