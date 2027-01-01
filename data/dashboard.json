@@ -1,39 +1,39 @@
 {
   "is_demo": false,
-  "score": 16,
-  "score_change": -3,
+  "score": 17,
+  "score_change": 1,
   "status": "Baixo risco",
   "headline": "Mercado ainda saudável",
   "summary_title": "Leitura do mercado",
   "summary": "Os sinais de preço e volatilidade ainda não formam uma combinação típica de bolha. O mercado pode estar aquecido, mas o quadro geral permanece em zona saudável.",
-  "updated_at": "2026-12-31T18:55:25.890449Z",
+  "updated_at": "2027-01-01T18:57:21.042951Z",
   "market_cards": [
     {
       "label": "NVIDIA",
       "symbol": "NVDA",
-      "value": "134,21",
-      "change": "-1,80% no último pregão",
+      "value": "134,85",
+      "change": "-1,33% no último pregão",
       "direction": "negative"
     },
     {
       "label": "Nasdaq",
       "symbol": "IXIC",
-      "value": "24.367,41",
-      "change": "-1,47% no último pregão",
+      "value": "24.493,17",
+      "change": "-0,96% no último pregão",
       "direction": "negative"
     },
     {
       "label": "VIX",
       "symbol": "VIX",
-      "value": "18,54",
-      "change": "+10,23% no último pregão",
+      "value": "17,69",
+      "change": "+5,17% no último pregão",
       "direction": "positive"
     },
     {
       "label": "Semicondutores",
       "symbol": "SMH",
-      "value": "428,60",
-      "change": "-1,95% no último pregão",
+      "value": "431,04",
+      "change": "-1,40% no último pregão",
       "direction": "negative"
     }
   ],
@@ -64,22 +64,18 @@
     },
     {
       "name": "Complacência do VIX",
-      "score": 69,
+      "score": 72,
       "weight": 15,
       "note": "Baixa volatilidade"
     },
     {
       "name": "Distância da média de 200 dias",
-      "score": 3,
+      "score": 4,
       "weight": 15,
       "note": "Alongamento de preço"
     }
   ],
   "history": [
-    {
-      "date": "2026-06-14",
-      "score": 34
-    },
     {
       "date": "2026-06-15",
       "score": 34
@@ -795,6 +791,10 @@
     {
       "date": "2026-12-31",
       "score": 16
+    },
+    {
+      "date": "2027-01-01",
+      "score": 17
     }
   ],
   "methodology_version": "1.0-price-proxy",
